@@ -1,0 +1,109 @@
+{
+  "mControlDataList": [
+    {
+      "name": "PRI",
+      "keycodes": [
+        -3,
+        0,
+        0,
+        0
+      ],
+      "width": 200.0,
+      "height": 150.0,
+      "dynamicX": "0.0 * ${screen_width}",
+      "dynamicY": "0.0 * ${screen_height}",
+      "opacity": 0.3,
+      "isToggle": false,
+      "isSwipeable": false,
+      "passThruEnabled": false
+    },
+    {
+      "name": "SEC",
+      "keycodes": [
+        -4,
+        0,
+        0,
+        0
+      ],
+      "width": 180.0,
+      "height": 90.0,
+      "dynamicX": "0.95 * ${screen_width} - ${width}",
+      "dynamicY": "0.9 * ${screen_height} - ${height}",
+      "opacity": 0.4,
+      "isToggle": false,
+      "isSwipeable": false,
+      "passThruEnabled": true
+    },
+    {
+      "name": "Crystal",
+      "keycodes": [
+        54,
+        -4,
+        0,
+        0
+      ],
+      "width": 105.0,
+      "height": 165.0,
+      "dynamicX": "0.65 * ${screen_width}",
+      "dynamicY": "0.0 * ${screen_height}",
+      "opacity": 0.35,
+      "isToggle": false,
+      "isSwipeable": true,
+      "passThruEnabled": false
+    },
+    {
+      "name": "Jump",
+      "keycodes": [
+        32,
+        0,
+        0,
+        0
+      ],
+      "width": 110.0,
+      "height": 110.0,
+      "dynamicX": "0.85 * ${screen_width}",
+      "dynamicY": "0.55 * ${screen_height}",
+      "opacity": 0.45,
+      "isToggle": false,
+      "isSwipeable": false,
+      "passThruEnabled": false
+    },
+    {
+      "name": "Sneak",
+      "keycodes": [
+        340,
+        0,
+        0,
+        0
+      ],
+      "width": 75.0,
+      "height": 60.0,
+      "dynamicX": "0.0 * ${screen_width}",
+      "dynamicY": "1.0 * ${screen_height} - ${height}",
+      "opacity": 0.4,
+      "isToggle": true,
+      "isSwipeable": false,
+      "passThruEnabled": false
+    }
+  ],
+  "mJoystickDataList": [
+    {
+      "name": "button",
+      "keycodes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "width": 190.0,
+      "height": 170.0,
+      "dynamicX": "0.1 * ${screen_width}",
+      "dynamicY": "1.0 * ${screen_height} - ${height}",
+      "opacity": 0.43,
+      "forwardLock": false
+    }
+  ],
+  "mDrawerDataList": [],
+  "scaledAt": 100.0,
+  "version": 8
+}
